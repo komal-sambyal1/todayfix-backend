@@ -9,7 +9,10 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/business")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://todayfix-frontend.vercel.app"
+})
 public class BusinessController {
 
     @Autowired
